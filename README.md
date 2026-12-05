@@ -31,3 +31,6 @@ Configurer un **Multibranch Pipeline** sous Jenkins connecté à GitHub via un *
 
 ### 6. Console Output (Branche `dev` #1)
 ![Console Output - Branche dev](images/06-console-output.png)
+
+## Rapport PDF
+- [Rapport_TP_MultiBranchPipeline_HOSAYNI_MOHAMED.pdf](Rapport_TP_MultiBranchPipeline_HOSAYNI_MOHAMED.pdf)
